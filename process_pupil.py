@@ -12,7 +12,7 @@ PER_SECOND_CSV = "g1_per_second_9games.csv"
 CLEAN_DIR = os.path.join("data", "cleaned")
 PROC_DIR = os.path.join("data", "processed")
 
-SUBJECTS = ["1", "4", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20"]
+SUBJECTS = ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20"]
 RAW_HZ = 1000
 TARGET_HZ = 20
 DECIM = RAW_HZ // TARGET_HZ  # 50
